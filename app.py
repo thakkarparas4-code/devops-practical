@@ -49,3 +49,6 @@ def delete_student(id: int):
             deleted = students_db.pop(i)
             return {"message": "Student deleted", "student": deleted}
     raise HTTPException(status_code=404, detail="Student not found")
+@app.get("/login")
+def login():
+    return {"message": "Login endpoint"}
